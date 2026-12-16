@@ -28,6 +28,6 @@ Meow.
 
 ## Notes
 
-- A cat does not belong to anyone”. The concept of ownership is not recognized by the feline operating system.
+- A cat is not an element of “someone”. The concept for human beings is not recognised by the feline operating system.
 - Cats cannot actually speak English. They communicate through body language and **Meowguage**. Your furry terminal will simply swish its tail impatiently or paw at you.
 - The cat is probably still sleeping, or preparing for its eighth nap of the day, as you're reading this README.
